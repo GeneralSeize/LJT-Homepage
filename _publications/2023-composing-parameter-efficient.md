@@ -3,7 +3,6 @@ title: "Composing Parameter-Efficient Modules with Arithmetic Operations"
 collection: publications
 category: conferences
 permalink: /publication/composing-parameter-efficient-modules
-filter: /publication/composing-parameter-efficient-modules
 excerpt: 'Co-author. NeurIPS 2023.'
 date: "2023"
 venue: 'NeurIPS 2023'

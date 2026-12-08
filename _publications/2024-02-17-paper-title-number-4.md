@@ -3,7 +3,6 @@ title: "In-Context Sharpness as Alerts: An Inner Representation Perspective for 
 collection: publications
 category: conferences
 permalink: /publication/in-context-sharpness-as-alerts
-filter: /publication/in-context-sharpness-as-alerts
 excerpt: 'Co-author. ICML 2024.'
 date: "2024"
 venue: 'ICML 2024'

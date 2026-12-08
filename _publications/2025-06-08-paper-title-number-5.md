@@ -3,7 +3,6 @@ title: "C-Eval: A Multi-Level Multi-Discipline Chinese Evaluation Suite for Foun
 collection: publications
 category: conferences
 permalink: /publication/ceval
-filter: /publication/ceval
 excerpt: 'Co-author. NeurIPS 2023.'
 date: "2023"
 venue: 'NeurIPS 2023'
